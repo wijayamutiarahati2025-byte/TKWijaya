@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pantau Wijaya - TK WIJAYA | NPSN 70058373</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+  body{background:#FFF7ED;color:#333}
+  header{background:#FF6B00;color:white;padding:20px;text-align:center;position:sticky;top:0;z-index:10}
+  header h1{font-size:28px} header p{opacity:.9;font-size:14px}
+  nav{display:flex;justify-content:center;gap:10px;background:white;padding:12px;box-shadow:0 2px 10px rgba(0,0,0,.08);flex-wrap:wrap}
+  nav a{text-decoration:none;color:#FF6B00;font-weight:700;padding:8px 14px;border:2px solid #FF6B00;border-radius:20px;font-size:14px}
+  nav a:hover{background:#FF6B00;color:white}
+  .hero{background:linear-gradient(135deg,#FF6B00,#FFB800);color:white;text-align:center;padding:50px 20px}
+  .hero h2{font-size:32px;margin-bottom:10px}
+  .hero p{max-width:600px;margin:0 auto 20px}
+  .btn{background:white;color:#FF6B00;padding:12px 22px;border-radius:25px;font-weight:800;text-decoration:none;display:inline-block}
+  .section{max-width:1000px;margin:0 auto;padding:35px 20px}
+  .section h3{color:#FF6B00;font-size:22px;margin-bottom:15px;text-align:center}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+  .card{background:white;padding:20px;border-radius:15px;box-shadow:0 3px 12px rgba(0,0,0,.07);text-align:center}
+  .card span{font-size:35px}
+  .card h4{margin:10px 0 6px}
+  .galeri{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+  .galeri div{background:#FFEAD5;height:130px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700;color:#FF6B00;text-align:center;padding:10px}
+  .pengumuman{background:#FFF1E0;border-left:5px solid #FF6B00;padding:15px;border-radius:10px;margin-bottom:12px}
+  .absensi{background:#1E293B;color:white;border-radius:15px;padding:25px;text-align:center}
+  .absensi a{background:#25D366;color:white;padding:12px 20px;border-radius:25px;text-decoration:none;font-weight:800;display:inline-block;margin:8px 5px}
+  footer{background:#1E293B;color:white;text-align:center;padding:25px 15px;font-size:14px}
+  footer a{color:#25D366;text-decoration:none;font-weight:700}
+  input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #ddd;margin-bottom:10px}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🎒 TK WIJAYA</h1>
+  <p>Pantau Wijaya | NPSN 70058373</p>
+</header>
+
+<nav>
+  <a href="#beranda">Beranda</a>
+  <a href="#absensi">Absensi</a>
+  <a href="#galeri">Galeri</a>
+  <a href="#pengumuman">Pengumuman</a>
+  <a href="#kontak">Kontak</a>
+</nav>
+
+<div class="hero" id="beranda">
+  <h2>Selamat Datang di TK Wijaya</h2>
+  <p>Belajar sambil bermain, mengaji, mewarnai, dan tumbuh ceria bersama. Orang tua bisa pantau kehadiran & kegiatan anak langsung dari HP.</p>
+  <a class="btn" href="#absensi">✅ Cek Absensi Hari Ini</a>
+</div>
+
+<div class="section" id="absensi">
+  <h3>📋 Absensi Hari Ini</h3>
+  <div class="absensi">
+    <p>Guru input absensi, Ortu langsung bisa lihat.</p>
+    <form onsubmit="alert('Terima kasih! Absensi tersimpan. (Hubungkan ke Google Form untuk data asli)');return false;">
+      <input type="text" placeholder="Nama Anak" required style="background:white;color:#333">
+      <select style="background:white;color:#333"><option>Hadir</option><option>Izin</option><option>Sakit</option><option>Alpa</option></select>
+      <input type="text" placeholder="Nama Guru / Penginput" required style="background:white;color:#333">
+      <button style="background:#FF6B00;color:white;border:none;padding:12px 20px;border-radius:25px;font-weight:800;width:100%">Kirim Absensi</button>
+    </form>
+    <a href="https://wa.me/6285880622902?text=Halo%20Admin%20TK%20Wijaya,%20saya%20mau%20tanya%20absensi">💬 Tanya Absensi via WA</a>
+  </div>
+</div>
+
+<div class="section">
+  <h3>✨ Kenapa TK Wijaya?</h3>
+  <div class="cards">
+    <div class="card"><span>📖</span><h4>Ngaji & Akhlak</h4><p>Pembiasaan doa, ngaji, dan akhlak mulia setiap hari.</p></div>
+    <div class="card"><span>🎨</span><h4>Bermain & Mewarnai</h4><p>Belajar motorik halus lewat bermain yang menyenangkan.</p></div>
+    <div class="card"><span>👨‍👩‍👧</span><h4>Ortu Bisa Pantau</h4><p>Absensi & galeri bisa dilihat langsung dari HP.</p></div>
+  </div>
+</div>
+
+<div class="section" id="galeri">
+  <h3>📸 Galeri Kegiatan</h3>
+  <div class="galeri">
+    <div>Ngaji Pagi</div><div>Mewarnai</div><div>Senam Ceria</div><div>Main Outdoor</div>
+  </div>
+  <p style="text-align:center;margin-top:12px;font-size:13px;color:#888">*Ganti kotak ini dengan foto asli kegiatan - tinggal upload foto ke folder yang sama</p>
+</div>
+
+<div class="section" id="pengumuman">
+  <h3>📢 Pengumuman</h3>
+  <div class="pengumuman"><b>PPDB 2026/2027 DIBUKA!</b><br>Pendaftaran siswa baru TK Wijaya sudah dibuka. Kuota terbatas. Hubungi Admin via WA.</div>
+  <div class="pengumuman"><b>Libur / Kegiatan</b><br>Info libur & kegiatan akan di-update di sini dan di grup WA Ortu.</div>
+  <div class="pengumuman"><b>Iuran / Administrasi</b><br>Konfirmasi pembayaran via WA Admin. Simpan bukti transfer.</div>
+</div>
+
+<div class="section" id="kontak" style="text-align:center">
+  <h3>📞 Kontak Admin</h3>
+  <p><b>TK WIJAYA</b> - NPSN 70058373</p>
+  <p>Email: tkwijaya072025@gmail.com</p><br>
+  <a class="btn" style="background:#25D366;color:white" href="https://wa.me/6285880622902?text=Halo%20Admin%20TK%20Wijaya">Chat WA Admin</a>
+</div>
+
+<footer>
+  © 2026 TK WIJAYA - Pantau Wijaya<br>
+  Dibuat untuk Guru & Orang Tua | <a href="https://wa.me/6285880622902">Hubungi Kami</a>
+</footer>
+
+</body>
+</html>
